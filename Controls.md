@@ -1,6 +1,6 @@
 # Desktop Menu - Page Layout
 
-### Desktop Page
+## Desktop Page
 
 <img src="https://raw.githubusercontent.com/kikipoulet/SukiUI/main/Images/DesktopMenuAvecItems.gif"></img>
 
@@ -62,7 +62,7 @@
 - The DesktopPage Control can show a dialog inside the window, go to `Interactivity -> Dialog` to get more information.
 - Minimize and maximize buttons can be enabled in XAML by setting `IsMinimizeButtonEnabled` and `IsMaximizeButtonEnabled` properties to `True`. Default is `False`.
 
-### Side Menu
+## Side Menu
 
 <img src="https://raw.githubusercontent.com/kikipoulet/SukiUI/main/Images/SideMenu3.gif"></img>
 
@@ -155,9 +155,21 @@ Code-Behind method
 
 </details>
 
+## Tabs
+ 
+ <img src="https://raw.githubusercontent.com/kikipoulet/SukiUI/main/Images/Tabs3.gif"></img>
+ ```
+  <TabControl>
+       <TabItem Header="Tab 1" />
+       <TabItem Header="Tab 2" />
+       <TabItem Header="Tab 3" />
+  </TabControl>
+  
+ ``` 
+
 # Button - Inputs
 
-### ToggleSwitch
+## ToggleSwitch
 
 <img src="https://raw.githubusercontent.com/kikipoulet/SukiUI/main/Images/ToggleSwitch3.gif"></img>
 
@@ -166,7 +178,7 @@ Code-Behind method
 ```
 
 
-### Buttons
+## Buttons
 
 <img src="https://raw.githubusercontent.com/kikipoulet/SukiUI/main/Images/Buttons3.gif"></img>
 ```
@@ -187,7 +199,7 @@ Code-Behind method
  </Button>
 ```
  
- ### Slider
+ ## Slider
  
  <img src="https://raw.githubusercontent.com/kikipoulet/SukiUI/main/Images/Slider3.gif"></img>
  ``` 
@@ -195,7 +207,7 @@ Code-Behind method
  ``` 
 
 
- ### TextBox
+ ## TextBox
  
  <img src="https://raw.githubusercontent.com/kikipoulet/SukiUI/main/Images/TextBoxBottom.gif"></img>
  ``` 
@@ -207,7 +219,7 @@ Code-Behind method
  ``` 
 
 
-### ComboBox
+## ComboBox
 
 <img src="https://raw.githubusercontent.com/kikipoulet/SukiUI/main/Images/ComboBox.gif"></img>
 
@@ -222,14 +234,14 @@ Code-Behind method
 </ComboBox>
 ```
 
- ### NumericUpDown
+ ## NumericUpDown
  
  <img src="https://raw.githubusercontent.com/kikipoulet/SukiUI/main/Images/NumericUpDown.png"></img>
  ``` 
  <NumericUpDown></NumericUpDown>
  ```
  
- ### RadioButton 
+ ## RadioButton 
  
  <img src="https://raw.githubusercontent.com/kikipoulet/SukiUI/main/Images/RadioButton.png"></img>
  ```
@@ -242,7 +254,7 @@ Code-Behind method
 
 # Progress
 
-### Stepper
+## Stepper
 
 <img src="https://raw.githubusercontent.com/kikipoulet/SukiUI/main/Images/Stepper.gif"></img>
 
@@ -260,7 +272,7 @@ this.FindControl<Stepper>("myStep").Index = 2;
 ```
 
 
-### CircleProgressBar
+## CircleProgressBar
 
 <img src="https://raw.githubusercontent.com/kikipoulet/SukiUI/main/Images/CircleProgressBar3.gif"></img>
 ``` 
@@ -274,7 +286,7 @@ xmlns:suki="clr-namespace:SukiUI.Controls;assembly=SukiUI"
 
 
 
-### Loading
+## Loading
 
 <img src="https://raw.githubusercontent.com/kikipoulet/SukiUI/main/Images/Loading3.gif"></img> 
 
@@ -286,10 +298,202 @@ xmlns:suki="clr-namespace:SukiUI.Controls;assembly=SukiUI"
 ``` 
      
      
-### ProgressBar
+## ProgressBar
 
 <img src="https://raw.githubusercontent.com/kikipoulet/SukiUI/main/Images/ProgressBar3.gif"></img>
 ```
 <ProgressBar  Value="60" />
+``` 
+
+# Data Presentation
+
+## PropertyGrid
+
+<img src="https://raw.githubusercontent.com/kikipoulet/SukiUI/main/Images/PropertyGrid3.gif"></img> 
+
+ ``` 
+xmlns:suki="clr-namespace:SukiUI.Controls;assembly=SukiUI"
+...
+
+<suki:PropertyGrid Name="propertyGrid" />
+
+...
+
+this.FindControl<PropertyGrid>("propertyGrid").Item = new Person()
+{
+     Name = "Billy",
+     Partner = new Person()
+     {
+          Name = "Charles"
+     }
+};
+``` 
+
+ 
+ ## DataGrid
+ 
+ <img src="https://raw.githubusercontent.com/kikipoulet/SukiUI/main/Images/DataGrid.gif"></img>
+ ```
+ <DataGrid Name="myDataGrid" AutoGenerateColumns="True" IsReadOnly="True" />
+ ```
+ ```
+ this.FindControl<DataGrid>("myDataGrid").Items = new List<Person>();
+ ```
+
+## ListBox
+
+<img src="https://raw.githubusercontent.com/kikipoulet/SukiUI/main/Images/ListBox.png"></img>
+```
+ <ListBox>
+      <TextBlock>item 1</TextBlock>
+      <TextBlock>item 2</TextBlock>
+      <TextBlock>item 3</TextBlock>
+ </ListBox>
+ ```
+
+
+## TreeView 
+
+<img src="https://raw.githubusercontent.com/kikipoulet/SukiUI/main/Images/TreeView.gif"></img>
+``` 
+<TreeView>
+      <TreeViewItem Header="blub">
+          <TreeViewItem Header="blub" />
+          <TreeViewItem Header="blub" />
+      </TreeViewItem>
+      <TreeViewItem Header="blub" />
+      <TreeViewItem Header="blub" />
+</TreeView>
+```
+
+
+     
+ ## GroupBox
+
+<img src="https://raw.githubusercontent.com/kikipoulet/SukiUI/main/Images/GroupBox.png"></img> 
+
+ ``` 
+xmlns:suki="clr-namespace:SukiUI.Controls;assembly=SukiUI"
+...
+
+<suki:GroupBox Header="Test Header">
+    <Grid Height="100" Width="150">
+          <TextBlock VerticalAlignment="Center" HorizontalAlignment="Center">Test Content</TextBlock>
+    </Grid>
+</suki:GroupBox>
+```     
+
+# Interactivity 
+
+## Notification
+
+
+<img src="https://raw.githubusercontent.com/kikipoulet/SukiUI/main/Images/Notification3.gif"></img>
+```
+ WindowNotificationManager notificationManager;
+
+public MainWindow()
+{
+    InitializeComponent();
+    notificationManager = new WindowNotificationManager(this); 
+}
+
+private void ShowNotification(object sender, RoutedEventArgs e)
+{
+    var notif = new Avalonia.Controls.Notifications.Notification("title","message");
+    notificationManager.Show(notif);
+}
+```
+
+## Dialog
+
+<img src="https://raw.githubusercontent.com/kikipoulet/SukiUI/main/Images/Dialog3.gif"></img>
+
+Working when using DesktopPage control 
+
+Method 1 :
+```
+ // This static method will search the first DesktopPage control in your app and display the dialog
+ 	SukiUI.Controls.DesktopPage.ShowDialogS(  new MyUserControl()  );
+ 
+ // Close the dialog anywhere in your app
+ 	SukiUI.Controls.DesktopPage.CloseDialogS();
+
+```
+
+Method 2 :
+```
+ // Call the method directly from the DesktopPage Control
+
+ FindControl<DesktopPage>("MyDesktopPage").ShowDialog(  new TextBlock() { Text = "This is an example !" }  );
+
+```
+
+This is done with the DialogHost library ( https://github.com/AvaloniaUtils/DialogHost.Avalonia ), thanks to them !
+
+ ## Expander
+ 
+ <img src="https://raw.githubusercontent.com/kikipoulet/SukiUI/main/Images/Expander.gif"></img>
+
+ ```
+ <Expander Header="Click To Expand">
+           <TextBlock>Expanded</TextBlock>
+ </Expander>
+ 
+ ``` 
+
+## MessageBox
+
+<img src="https://raw.githubusercontent.com/kikipoulet/SukiUI/main/Images/MessageBox3.gif"></img>
+```
+ SukiUI.MessageBox.MessageBox.Info(this, "Title", "This is an information message that need to be read.");
+
+```
+
+# Others
+
+## Card and Hoverable
+
+<img src="https://raw.githubusercontent.com/kikipoulet/SukiUI/main/Images/Hoverable.gif"></img>
+``` 
+<Border Classes="Card"></Border>
+<Border Classes="Card Hoverable"></Border>
+```
+
+
+ 
+ ## TextBlock
+ 
+ <img src="https://raw.githubusercontent.com/kikipoulet/SukiUI/main/Images/TextBlock.png"></img>
+ ``` 
+ <StackPanel>
+      <TextBlock Classes="h1">h1</TextBlock>
+      <TextBlock Classes="h2">h2</TextBlock>
+      <TextBlock Classes="h3">h3</TextBlock>
+      <TextBlock Classes="h4">h4</TextBlock>
+      <TextBlock>Normal</TextBlock>
+      <TextBlock Classes="Accent">Accent</TextBlock>
+</StackPanel>
+``` 
+
+
+ 
+
+ 
+
+
+
+## ContextMenu
+
+<img src="https://raw.githubusercontent.com/kikipoulet/SukiUI/main/Images/ContextMenu.png"></img>
+```
+<Border.ContextMenu>
+     <ContextMenu>
+           <MenuItem Header="Menu item 1" />
+           <MenuItem Header="Menu item 2" />
+           <Separator />
+           <MenuItem Header="Menu item 3" />
+     </ContextMenu>
+</Border.ContextMenu>
 ``` 
 
