@@ -17,7 +17,7 @@ Suki is the name of my dog :-)
 
 ## 🖥️ Desktop Overview
 
-<img src="https://raw.githubusercontent.com/kikipoulet/SukiUI/main/Images/DesktopShow.gif"></img>
+<img src="https://raw.githubusercontent.com/kikipoulet/SukiUI/main/Images/overall.gif"></img>
 
 ## 📱 Mobile Overview
 
